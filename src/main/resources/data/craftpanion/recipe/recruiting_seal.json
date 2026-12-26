@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "E": "minecraft:emerald",
+    "P": "minecraft:paper"
+  },
+  "pattern": [
+    " G ",
+    "GEG",
+    " P "
+  ],
+  "result": {
+    "id": "craftpanion:recruiting_seal"
+  }
+}

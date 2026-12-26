@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "E": "minecraft:emerald",
+    "B": "minecraft:book",
+    "F": "minecraft:feather"
+  },
+  "pattern": [
+    " G ",
+    "EBE",
+    " F "
+  ],
+  "result": {
+    "id": "craftpanion:worker_ledger"
+  }
+}

@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "craftpanion",
+	"version": "${version}",
+	"name": "CraftPanion",
+	"description": "Recruit bipedal intelligent mobs as invulnerable workers that follow, guard a post, go home to your bed, and head out on resource-gathering expeditions.",
+	"authors": [
+		"ScottyD0ES"
+	],
+	"contact": {
+		"homepage": "https://github.com/ScottyD0ES/CraftPanion",
+		"sources": "https://github.com/ScottyD0ES/CraftPanion"
+	},
+	"license": "MIT",
+	"icon": "assets/craftpanion/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.scottydoes.craftpanion.CraftPanionMod"
+		],
+		"client": [
+			"com.scottydoes.craftpanion.client.CraftPanionClient"
+		]
+	},
+	"mixins": [
+		"craftpanion.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
